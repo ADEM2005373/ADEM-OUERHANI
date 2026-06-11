@@ -5,7 +5,7 @@ export const siteMeta = {
   title: 'Développeur Full Stack | Responsable IT | Consultant en Transformation Digitale',
   slogan: "Je transforme les idées en solutions numériques performantes grâce au développement web et à l'innovation technologique.",
   birthDate: '2005-05-03',
-  email: 'youremail@example.com',
+  email: 'ouerhaniade0805@gmail.com',
   phone: '+21629763603',
   github: 'https://github.com/ADEM2005373',
   linkedin: 'www.linkedin.com/in/adem-ouerhani-724743349'
