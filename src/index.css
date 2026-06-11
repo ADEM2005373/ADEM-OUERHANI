@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  @apply bg-bg text-white antialiased;
+}
+
+.dark body {
+}
+
+/* Form controls styling for dark professional look */
+input, textarea, select {
+  @apply bg-slate-800 text-white border-slate-700 placeholder-slate-400 rounded-md;
+}
+
+input:focus, textarea:focus, select:focus {
+  @apply outline-none ring-2 ring-primary ring-opacity-60;
+}
+
+button {
+  @apply font-medium;
+}
